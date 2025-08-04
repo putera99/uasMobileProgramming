@@ -1,0 +1,40 @@
+name: my_events_app
+description: "EventHub - A Flutter event management application."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.6.1'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  dio: ^5.4.0
+  get_storage: ^2.1.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1 # Cukup tambahkan paketnya di sini
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Pastikan Anda memiliki folder 'assets' di root proyek Anda
+  # dan di dalamnya ada file 'app_icon.png'
+  assets:
+    - assets/app_icon.png
+
+# --- Konfigurasi Icon Aplikasi ---
+# PENTING: Bagian ini harus berada di luar blok `dev_dependencies`
+# dan sejajar dengan `name`, `dependencies`, dan `dev_dependencies`.
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/app_icon.png"

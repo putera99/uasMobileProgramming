@@ -1,0 +1,2 @@
+/Users/elninoharri/Documents/AndroidWorkbench/my_events_app/android/app/.cxx/Debug/1j3y6r2n/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/elninoharri/Documents/AndroidWorkbench/my_events_app/android/app/.cxx/Debug/1j3y6r2n/armeabi-v7a/CMakeFiles/rebuild_cache.dir
